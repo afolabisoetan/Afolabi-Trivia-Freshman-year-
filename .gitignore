@@ -1,0 +1,10 @@
+# Visual Studio/IDE Files
+.vs/
+*.vsidx
+
+# Other common IDE/OS files to ignore
+*.[Dd]s_store
+
+# Binaries/Temporary Folders (if applicable)
+bin/
+obj/
